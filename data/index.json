@@ -1704,6 +1704,36 @@
       "region": "WEM",
       "date": "2026-12-04",
       "file": "WEM-2026-12-04.json"
+    },
+    {
+      "region": "NSW1",
+      "date": "2026-12-05",
+      "file": "NSW1-2026-12-05.json"
+    },
+    {
+      "region": "QLD1",
+      "date": "2026-12-05",
+      "file": "QLD1-2026-12-05.json"
+    },
+    {
+      "region": "SA1",
+      "date": "2026-12-05",
+      "file": "SA1-2026-12-05.json"
+    },
+    {
+      "region": "TAS1",
+      "date": "2026-12-05",
+      "file": "TAS1-2026-12-05.json"
+    },
+    {
+      "region": "VIC1",
+      "date": "2026-12-05",
+      "file": "VIC1-2026-12-05.json"
+    },
+    {
+      "region": "WEM",
+      "date": "2026-12-05",
+      "file": "WEM-2026-12-05.json"
     }
   ]
 }
