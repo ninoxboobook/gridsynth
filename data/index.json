@@ -2124,6 +2124,36 @@
       "region": "WEM",
       "date": "2026-12-18",
       "file": "WEM-2026-12-18.json"
+    },
+    {
+      "region": "NSW1",
+      "date": "2026-12-19",
+      "file": "NSW1-2026-12-19.json"
+    },
+    {
+      "region": "QLD1",
+      "date": "2026-12-19",
+      "file": "QLD1-2026-12-19.json"
+    },
+    {
+      "region": "SA1",
+      "date": "2026-12-19",
+      "file": "SA1-2026-12-19.json"
+    },
+    {
+      "region": "TAS1",
+      "date": "2026-12-19",
+      "file": "TAS1-2026-12-19.json"
+    },
+    {
+      "region": "VIC1",
+      "date": "2026-12-19",
+      "file": "VIC1-2026-12-19.json"
+    },
+    {
+      "region": "WEM",
+      "date": "2026-12-19",
+      "file": "WEM-2026-12-19.json"
     }
   ]
 }
